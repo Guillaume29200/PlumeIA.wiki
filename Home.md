@@ -7,8 +7,7 @@ PlumeIA vous aide à **rédiger, corriger, traduire et générer du code HTML** 
 
 ## 🚀 Sections principales du Wiki
 
-- [📥 Installation](Installation) – Comment installer PlumeIA et configurer vos API keys.
-- [⚙️ Configuration](Configuration) – Paramètres, providers et options avancées.
+- [📥 Installation/Configuration](Installation/Configuration) – Comment installer PlumeIA et configurer vos API keys.
 - [🤖 Fonctionnalités IA](Fonctionnalites-IA) – Rédaction, correction, traduction et génération de code HTML.
 - [📊 Comparatif des providers](Comparatif-IA) – Mistral, Claude et OpenAI : forces et limites.
 - [🧩 Développement & Plugins](Plugins) – Ajouter ou créer des plugins pour PlumeIA.
