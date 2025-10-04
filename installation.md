@@ -7,7 +7,7 @@ Ce guide vous accompagne dans l'installation et la configuration initiale de Plu
 ## ⚙️ Prérequis
 
 ### Serveur
-- **PHP 8.0 ou supérieur**
+- **PHP 8.4 ou supérieur**
 - **Serveur web** : Apache, Nginx, ou serveur PHP intégré
 - **Extensions PHP** : `json`, `curl`, `mbstring`
 
@@ -29,7 +29,7 @@ Ce guide vous accompagne dans l'installation et la configuration initiale de Plu
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-repo/PlumeIA.git
+git clone https://github.com/Guillaume29200/PlumeIA.git
 cd PlumeIA
 
 # Configurer les permissions
@@ -42,7 +42,7 @@ cp config/ia-config.example.php config/ia-config.php
 
 ### Méthode 2 : Téléchargement ZIP
 
-1. Télécharger la [dernière release](https://github.com/votre-repo/PlumeIA/releases)
+1. Télécharger la [dernière release](https://github.com/Guillaume29200/PlumeIA/releases)
 2. Extraire l'archive dans votre dossier web
 3. Copier `config/ia-config.example.php` → `config/ia-config.php`
 
