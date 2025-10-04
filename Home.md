@@ -2,7 +2,7 @@
 
 **PlumeIA** est un éditeur de texte enrichi moderne qui intègre plusieurs intelligences artificielles (OpenAI, Mistral AI, Claude) pour vous assister dans la rédaction, correction, traduction et génération de contenu.
 
-[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/votre-repo/PlumeIA)
+[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/Guillaume29200/PlumeIA)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![PHP](https://img.shields.io/badge/PHP-8.0+-purple.svg)](https://php.net)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -68,7 +68,7 @@
 
 ```bash
 # 1. Cloner le repository
-git clone https://github.com/votre-repo/PlumeIA.git
+git clone https://github.com/Guillaume29200/PlumeIA.git
 
 # 2. Configurer les clés API
 cp config/ia-config.example.php config/ia-config.php
@@ -87,7 +87,7 @@ http://localhost/PlumeIA/
 
 | Technologie | Usage |
 |-------------|-------|
-| **PHP 8.0+** | Backend, gestion API |
+| **PHP 8.4+** | Backend, gestion API |
 | **JavaScript ES6+** | Frontend, plugins |
 | **Bootstrap 5.3** | Interface utilisateur |
 | **Prism.js** | Coloration syntaxique |
@@ -139,8 +139,8 @@ Développé avec passion pour la communauté gaming et eSport.
 
 **Projet lié :**
 - [eSport-CMS](https://esport-cms.net) - CMS pour équipes gaming
-- [FPSmeter](https://fpsmeter.com) - Monitoring serveurs de jeux
-- [GameServer-Hub](https://gameserver-hub.com) - Gestion serveurs automatisée
+- [FPSmeter](https://fpsmeter.esport-cms.net/) - Monitoring serveurs de jeux
+- [GameServer-Hub](https://gameserver-hub.com/) - Gestion serveurs automatisée
 
 ---
 
